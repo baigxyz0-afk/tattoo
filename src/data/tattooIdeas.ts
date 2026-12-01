@@ -4494,5 +4494,431 @@ The design is also about home and direction: a reminder of where you come from w
       }
     ]
   }
-
+,
+  {
+    "id": 202,
+    "slug": "mother-daughter-tattoos",
+    "title": "Mother Daughter Tattoos",
+    "keyword": "mother daughter tattoos",
+    "category": "Meanings & Memorials",
+    "shortDescription": "Explore meaningful mother daughter tattoos, matching fine-line florals, birth flowers, and timeless minimalist symbols.",
+    "meaning": "Unconditional love, generational bond, shared strength, and lifelong family connection.",
+    "bestPlacements": [
+      "Inner Forearm",
+      "Wrist",
+      "Ankle",
+      "Collarbone"
+    ],
+    "painLevel": "Low to Moderate (3/10)",
+    "healingTime": "2 to 3 weeks",
+    "popularStyles": [
+      "Fine Line",
+      "Minimalist",
+      "Botanical",
+      "Micro-Detail"
+    ],
+    "designTips": [
+      "Choose matching birth flowers or intertwined stems that look complete both together and individually.",
+      "Keep fine-line lettering or dates at least 8mm tall so they stay crisp and legible over decades.",
+      "Place the design on matching inner wrists or forearms for effortless everyday visibility."
+    ],
+    "image": "/images/portfolio/100.jpg",
+    "faqs": [
+      {
+        "question": "What are the most popular mother daughter tattoo ideas?",
+        "answer": "Matching birth month flowers, infinity hearts, sun and moon pairs, intertwined pinkies, and handwritten signature quotes are top choices."
+      },
+      {
+        "question": "Where is the best place for a matching mother daughter tattoo?",
+        "answer": "The inner wrist, inner forearm, ankle, and behind the ear are the most popular placements for delicate matching pieces."
+      }
+    ]
+  },
+  {
+    "id": 203,
+    "slug": "couple-tattoos",
+    "title": "Couple Tattoos",
+    "keyword": "couple tattoo ideas",
+    "category": "Meanings & Memorials",
+    "shortDescription": "Discover creative couple tattoo ideas, matching minimalist symbols, lock and key motifs, and meaningful date designs.",
+    "meaning": "Partnership, devotion, shared memories, and complementary balance.",
+    "bestPlacements": [
+      "Ring Finger",
+      "Inner Wrist",
+      "Forearm",
+      "Ribcage"
+    ],
+    "painLevel": "Low to Moderate (3/10)",
+    "healingTime": "2 to 3 weeks",
+    "popularStyles": [
+      "Minimalist",
+      "Fine Line",
+      "Traditional",
+      "Geometric"
+    ],
+    "designTips": [
+      "Pick symbolic motifs like sun and moon, lock and key, or Roman numerals rather than literal names.",
+      "Ensure each half of a split design looks strong and balanced on its own.",
+      "Ring finger tattoos require extra care and occasional touch-ups due to high hand friction."
+    ],
+    "image": "/images/portfolio/102.jpg",
+    "faqs": [
+      {
+        "question": "What are timeless couple tattoo ideas without names?",
+        "answer": "Coordinates of where you met, matching Roman numerals, sun and moon, puzzle pieces, and minimalist wave lines are timeless alternatives."
+      },
+      {
+        "question": "Do matching finger tattoos fade quickly?",
+        "answer": "Yes, finger skin sheds faster than other areas, so fine-line finger tattoos may need a touch-up every few years."
+      }
+    ]
+  },
+  {
+    "id": 204,
+    "slug": "behind-ear-tattoos",
+    "title": "Behind Ear Tattoos",
+    "keyword": "behind the ear tattoos",
+    "category": "Body Placements",
+    "shortDescription": "Browse delicate behind ear tattoos including micro florals, celestial moons, butterflies, and minimalist line art.",
+    "meaning": "Subtle self-expression, intuition, personal secrets, and understated elegance.",
+    "bestPlacements": [
+      "Behind the Ear",
+      "Mastoid Bone",
+      "Upper Neck"
+    ],
+    "painLevel": "Moderate to High (6/10)",
+    "healingTime": "2 weeks",
+    "popularStyles": [
+      "Micro-Detail",
+      "Fine Line",
+      "Minimalist",
+      "Dotwork"
+    ],
+    "designTips": [
+      "Keep designs simple and uncluttered because the skin behind the ear is small and curved.",
+      "Avoid overly intricate shading that can blur in thin mastoid skin over time.",
+      "Tie hair back during the first 10 days of healing to prevent snagging and bacteria transfer."
+    ],
+    "image": "/images/portfolio/103.jpg",
+    "faqs": [
+      {
+        "question": "Do behind the ear tattoos hurt a lot?",
+        "answer": "They rate around 6/10 due to thin skin over the mastoid bone and loud needle vibration, but sessions are very short (15–30 minutes)."
+      },
+      {
+        "question": "How long do behind ear tattoos take to heal?",
+        "answer": "Surface healing takes about 10 to 14 days, provided you keep hair products and headphones away from the fresh ink."
+      }
+    ]
+  },
+  {
+    "id": 205,
+    "slug": "friendship-tattoos",
+    "title": "Friendship Tattoos",
+    "keyword": "best friend tattoos",
+    "category": "Meanings & Memorials",
+    "shortDescription": "Find inspiring best friend tattoos, matching tiny symbols, wildflowers, and shared quote designs that last a lifetime.",
+    "meaning": "Loyalty, chosen family, shared adventures, and unbreakable camaraderie.",
+    "bestPlacements": [
+      "Ankle",
+      "Inner Wrist",
+      "Outer Forearm",
+      "Shoulder"
+    ],
+    "painLevel": "Low (3/10)",
+    "healingTime": "2 weeks",
+    "popularStyles": [
+      "Fine Line",
+      "Minimalist",
+      "Traditional Flash",
+      "Line Art"
+    ],
+    "designTips": [
+      "Choose a shared inside joke, travel coordinate, or matching botanical sprig.",
+      "Book back-to-back appointments with the same artist so line weights and scale match.",
+      "Keep the size at least 1 to 2 inches for clean, long-lasting detail."
+    ],
+    "image": "/images/portfolio/104.jpg",
+    "faqs": [
+      {
+        "question": "What are the best matching tattoos for 2 or 3 friends?",
+        "answer": "Three-dot triangles, matching wildflowers, celestial phases, tiny paper airplanes, and minimalist hearts work great for duos or trios."
+      },
+      {
+        "question": "Can we get matching tattoos in the same session?",
+        "answer": "Yes, most studios love booking best friend sessions back-to-back in a single appointment."
+      }
+    ]
+  },
+  {
+    "id": 206,
+    "slug": "greek-mythology-tattoos",
+    "title": "Greek Mythology Tattoos",
+    "keyword": "greek mythology tattoos",
+    "category": "Motifs & Animals",
+    "shortDescription": "Explore epic Greek mythology tattoos featuring Zeus, Athena, Medusa, Icarus, and classical marble statue realism.",
+    "meaning": "Wisdom, resilience, fate, heroism, and classical philosophical strength.",
+    "bestPlacements": [
+      "Full Sleeve",
+      "Outer Forearm",
+      "Chest",
+      "Upper Back"
+    ],
+    "painLevel": "Moderate (4/10)",
+    "healingTime": "3 weeks",
+    "popularStyles": [
+      "Black & Grey Realism",
+      "Fine Line",
+      "Micro-Realism",
+      "Engraving"
+    ],
+    "designTips": [
+      "Use high-contrast chiaroscuro shading to capture the depth of classical marble statues.",
+      "Frame portraits with olive branches, Greek columns, or geometric ratios.",
+      "Give statue and portrait pieces enough vertical space on the forearm or bicep for facial detail."
+    ],
+    "image": "/images/portfolio/105.jpg",
+    "faqs": [
+      {
+        "question": "Which Greek mythology tattoos are most popular?",
+        "answer": "Medusa, Icarus, Athena, Zeus, Poseidon, and classical bust sculptures are the most requested mythological designs."
+      },
+      {
+        "question": "What style looks best for Greek statue tattoos?",
+        "answer": "Black and grey realism or fine-line engraving styles capture stone textures and dramatic lighting best."
+      }
+    ]
+  },
+  {
+    "id": 207,
+    "slug": "lower-back-tattoos",
+    "title": "Lower Back Tattoos",
+    "keyword": "lower back tattoos",
+    "category": "Body Placements",
+    "shortDescription": "Discover modern lower back tattoos from cyber-sigilism and symmetrical mandalas to fine-line botanicals.",
+    "meaning": "Symmetry, personal empowerment, sensuality, and bold Y2K revival.",
+    "bestPlacements": [
+      "Lower Back",
+      "Sacrum",
+      "Hip-to-Hip"
+    ],
+    "painLevel": "Moderate to High (6/10)",
+    "healingTime": "2 to 3 weeks",
+    "popularStyles": [
+      "Cyber Sigilism",
+      "Sacred Geometry",
+      "Fine Line",
+      "Tribal"
+    ],
+    "designTips": [
+      "Center symmetrical designs precisely along the spine for balanced visual flow.",
+      "Wear loose, low-waisted clothing during healing to avoid waistband friction.",
+      "Cyber-sigilism and delicate ornamental wings complement the natural curve of the lower back."
+    ],
+    "image": "/images/portfolio/lower-back-tattoo-designs/lower-back-tattoo-designs-1.jpg",
+    "faqs": [
+      {
+        "question": "Are lower back tattoos back in style?",
+        "answer": "Yes, Y2K cyber-sigilism, ornamental filigree, and fine-line symmetrical wings have made lower back tattoos hugely popular again."
+      },
+      {
+        "question": "How painful is a lower back tattoo?",
+        "answer": "It rates around 6/10; the center over the spine feels sharper, while the sides are more tolerable."
+      }
+    ]
+  },
+  {
+    "id": 208,
+    "slug": "small-tattoos",
+    "title": "Small Tattoos",
+    "keyword": "small tattoo ideas",
+    "category": "Trending & Modern",
+    "shortDescription": "Browse 2026 small tattoo ideas including dainty florals, micro symbols, tiny script, and minimalist wrist ink.",
+    "meaning": "Subtle personal reminders, minimalist aesthetics, and effortless first-tattoo versatility.",
+    "bestPlacements": [
+      "Inner Wrist",
+      "Ankle",
+      "Behind Ear",
+      "Collarbone"
+    ],
+    "painLevel": "Low (2/10)",
+    "healingTime": "1 to 2 weeks",
+    "popularStyles": [
+      "Minimalist",
+      "Fine Line",
+      "Micro-Detail"
+    ],
+    "designTips": [
+      "Avoid cramming too many tiny details into a 1-inch space so the ink does not blur over time.",
+      "Choose clean, open linework with breathing room.",
+      "Small tattoos heal fast, usually within 10 to 14 days."
+    ],
+    "image": "/images/portfolio/107.jpg",
+    "faqs": [
+      {
+        "question": "How much do small tattoos usually cost?",
+        "answer": "Most studios have a shop minimum between $100 and $200 for small minimalist tattoos."
+      },
+      {
+        "question": "Where is the least painful spot for a small tattoo?",
+        "answer": "The outer forearm, upper outer arm, and calf are the least painful spots for a first small tattoo."
+      }
+    ]
+  },
+  {
+    "id": 209,
+    "slug": "tattoos-for-women",
+    "title": "Tattoos for Women",
+    "keyword": "tattoos for women",
+    "category": "Trending & Modern",
+    "shortDescription": "Explore curated tattoos for women including fine-line botanicals, sternum mandalas, dainty butterflies, and spine script.",
+    "meaning": "Grace, resilience, individuality, and expressive body art.",
+    "bestPlacements": [
+      "Collarbone",
+      "Ribcage",
+      "Spine",
+      "Forearm",
+      "Ankle"
+    ],
+    "painLevel": "Low to Moderate (3/10)",
+    "healingTime": "2 to 3 weeks",
+    "popularStyles": [
+      "Fine Line",
+      "Botanical",
+      "Micro-Realism",
+      "Watercolor"
+    ],
+    "designTips": [
+      "Follow natural body contours like the collarbone, rib curve, or shoulder blade.",
+      "Fine-line florals and celestial motifs pair seamlessly with jewelry and everyday styling.",
+      "Use broad-spectrum SPF 50+ after healing to keep delicate lines crisp."
+    ],
+    "image": "/images/portfolio/108.jpg",
+    "faqs": [
+      {
+        "question": "What are the most popular tattoo placements for women?",
+        "answer": "The inner forearm, collarbone, spine, ribs, ankle, and behind the ear are top placements."
+      },
+      {
+        "question": "Do fine-line tattoos age well?",
+        "answer": "Yes, when applied at the proper dermal depth by a specialist and protected from sun exposure."
+      }
+    ]
+  },
+  {
+    "id": 210,
+    "slug": "back-piece-tattoos",
+    "title": "Back Piece Tattoos",
+    "keyword": "back piece tattoos",
+    "category": "Body Placements",
+    "shortDescription": "Discover grand back piece tattoos including Japanese Irezumi dragons, gothic angels, and full-back sacred geometry.",
+    "meaning": "Ultimate artistic commitment, protection, power, and storytelling on the body’s largest canvas.",
+    "bestPlacements": [
+      "Full Back",
+      "Upper Back",
+      "Shoulder Blades"
+    ],
+    "painLevel": "Moderate to High (7/10)",
+    "healingTime": "3 to 4 weeks per session",
+    "popularStyles": [
+      "Japanese Irezumi",
+      "Black & Grey Realism",
+      "Blackwork",
+      "Neo-Traditional"
+    ],
+    "designTips": [
+      "Use the entire back as one unified composition rather than scattered small pieces.",
+      "Expect 20 to 50+ hours across multiple sessions spaced 3 to 4 weeks apart.",
+      "Have someone help apply thin aftercare lotion to hard-to-reach upper back areas."
+    ],
+    "image": "/images/portfolio/109.jpg",
+    "faqs": [
+      {
+        "question": "How many hours does a full back piece tattoo take?",
+        "answer": "A full back piece typically requires 25 to 50+ hours divided into 5 to 10 sessions."
+      },
+      {
+        "question": "Which part of the back hurts the most?",
+        "answer": "The spine, lower back/kidneys, and upper shoulder blades are the most sensitive zones."
+      }
+    ]
+  },
+  {
+    "id": 211,
+    "slug": "family-tattoos",
+    "title": "Family Tattoos",
+    "keyword": "family tattoo ideas",
+    "category": "Meanings & Memorials",
+    "shortDescription": "Find meaningful family tattoo ideas including birth flower bouquets, family crests, Roman numerals, and portrait ink.",
+    "meaning": "Heritage, unconditional support, legacy, and honoring loved ones.",
+    "bestPlacements": [
+      "Forearm",
+      "Chest",
+      "Upper Arm",
+      "Wrist"
+    ],
+    "painLevel": "Low to Moderate (3/10)",
+    "healingTime": "2 to 3 weeks",
+    "popularStyles": [
+      "Fine Line",
+      "Black & Grey Realism",
+      "Botanical",
+      "Script"
+    ],
+    "designTips": [
+      "Combine each family member’s birth flower into a single cohesive bouquet.",
+      "Use handwritten notes or signatures from parents or grandparents for deeply personal ink.",
+      "Leave room if you plan to add future family dates or initials."
+    ],
+    "image": "/images/portfolio/110.jpg",
+    "faqs": [
+      {
+        "question": "What is the most popular family tattoo idea?",
+        "answer": "Birth flower bouquets representing each family member, Roman numeral dates, and tree-of-life designs are top favorites."
+      },
+      {
+        "question": "Can I turn a loved one’s handwriting into a tattoo?",
+        "answer": "Yes, bring a clear photo or scan of the handwriting to your consultation so the artist can stencil it accurately."
+      }
+    ]
+  },
+  {
+    "id": 212,
+    "slug": "face-tattoos",
+    "title": "Face Tattoos",
+    "keyword": "face tattoos",
+    "category": "Body Placements",
+    "shortDescription": "Explore bold face tattoos including temple script, micro celestial symbols, cheekbone art, and cultural markings.",
+    "meaning": "Fearless individuality, artistic identity, and deep cultural or personal symbolism.",
+    "bestPlacements": [
+      "Temple",
+      "Above Eyebrow",
+      "Cheekbone",
+      "Sideburn"
+    ],
+    "painLevel": "Moderate to High (7/10)",
+    "healingTime": "2 weeks",
+    "popularStyles": [
+      "Fine Line",
+      "Chicano Script",
+      "Micro-Detail",
+      "Blackwork"
+    ],
+    "designTips": [
+      "Consider long-term career and lifestyle impact carefully before committing to facial ink.",
+      "Keep facial designs minimal and clean, as facial skin is exposed to daily UV rays.",
+      "Apply daily SPF 50+ sunscreen once healed to prevent rapid fading."
+    ],
+    "image": "/images/portfolio/112.jpg",
+    "faqs": [
+      {
+        "question": "Do face tattoos fade faster than body tattoos?",
+        "answer": "Yes, because the face is constantly exposed to sunlight and skincare products, requiring diligent SPF protection."
+      },
+      {
+        "question": "How painful is a face tattoo?",
+        "answer": "Areas close to bone like the temple and cheekbone rate around 6–7/10, though small pieces finish quickly."
+      }
+    ]
+  }
 ];
