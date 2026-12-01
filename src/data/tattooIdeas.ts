@@ -5039,5 +5039,123 @@ The design is also about home and direction: a reminder of where you come from w
         "answer": "With proper depth and daily SPF 50+ sun protection after healing, fine-line botanicals stay sharp for years."
       }
     ]
+  },
+  {
+    "id": 216,
+    "slug": "spider-web-tattoo",
+    "title": "Spider Web Tattoo",
+    "keyword": "spider web cobweb elbow tattoo",
+    "category": "Motifs & Animals",
+    "shortDescription": "Explore spider web tattoo meanings, classic elbow cobweb symbolism, traditional blackwork styles, and placement tips.",
+    "meaning": "Resilience, time served, entrapment overcome, fate, and classic traditional heritage.",
+    "bestPlacements": [
+      "Elbow",
+      "Knee",
+      "Shoulder",
+      "Neck"
+    ],
+    "painLevel": "High (8/10 on Elbow)",
+    "healingTime": "2 to 3 weeks",
+    "popularStyles": [
+      "American Traditional",
+      "Blackwork",
+      "Fine Line",
+      "Dotwork"
+    ],
+    "designTips": [
+      "Center the web hub directly on the tip of the elbow so the strands expand naturally with arm movement.",
+      "Use bold traditional black lines for classic contrast or fine-line stippling for a modern look.",
+      "Avoid bending the elbow excessively during the first 5 days of healing."
+    ],
+    "image": "/images/portfolio/114.jpg",
+    "faqs": [
+      {
+        "question": "What does a spider web tattoo on the elbow mean?",
+        "answer": "Historically linked to sailors and prison symbolism representing time or struggle, today it is widely worn as a classic American Traditional and blackwork aesthetic motif."
+      },
+      {
+        "question": "Does an elbow spider web tattoo hurt?",
+        "answer": "Yes, the elbow bone (olecranon) is one of the more sensitive spots (8/10), though linework is relatively quick."
+      }
+    ]
+  },
+  {
+    "id": 217,
+    "slug": "three-dots-tattoo",
+    "title": "Three Dots Tattoo",
+    "keyword": "meaning of 3 dots tattoo",
+    "category": "Meanings & Memorials",
+    "shortDescription": "Discover the cultural meanings behind the three dots tattoo (mi vida loca), minimalist ellipsis symbolism, and subtle placements.",
+    "meaning": "Mi vida loca (my crazy life), past-present-future, mind-body-soul, and minimalist continuity.",
+    "bestPlacements": [
+      "Hand",
+      "Wrist",
+      "Behind Ear",
+      "Forearm",
+      "Finger"
+    ],
+    "painLevel": "Low to Moderate (3/10)",
+    "healingTime": "1 to 2 weeks",
+    "popularStyles": [
+      "Minimalist",
+      "Fine Line",
+      "Chicano",
+      "Micro-Detail"
+    ],
+    "designTips": [
+      "Decide between a triangular formation (traditional) or a linear ellipsis (modern minimalist).",
+      "Keep dot spacing balanced so they do not merge together as ink settles over the years.",
+      "Hand and finger placements may need a quick touch-up after a few years."
+    ],
+    "image": "/images/portfolio/115.jpg",
+    "faqs": [
+      {
+        "question": "What is the meaning of the 3 dots tattoo?",
+        "answer": "In Chicano culture it stands for \"mi vida loca\" (my crazy life), while in minimalist art it often represents mind-body-soul, past-present-future, or \"to be continued.\""
+      },
+      {
+        "question": "Where do people usually get the three dots tattoo?",
+        "answer": "The webbing between thumb and index finger, inner wrist, behind the ear, and forearm are the most common spots."
+      }
+    ]
+  },
+  {
+    "id": 218,
+    "slug": "sparrow-tattoo",
+    "title": "Sparrow Tattoo",
+    "keyword": "sparrow symbolism tattoo",
+    "category": "Motifs & Animals",
+    "shortDescription": "Explore sparrow tattoo symbolism, traditional sailor heritage, loyalty meanings, and chest or forearm placement ideas.",
+    "meaning": "Loyalty, safe return home, freedom, love, and maritime tradition.",
+    "bestPlacements": [
+      "Chest",
+      "Collarbone",
+      "Forearm",
+      "Shoulder"
+    ],
+    "painLevel": "Low to Moderate (4/10)",
+    "healingTime": "2 to 3 weeks",
+    "popularStyles": [
+      "American Traditional",
+      "Neo-Traditional",
+      "Fine Line",
+      "Black & Grey"
+    ],
+    "designTips": [
+      "Pair two facing sparrows on the chest or collarbone for classic symmetry.",
+      "Traditional blue, red, and golden-brown palettes give sparrows timeless punch.",
+      "Angle the wings upward along the collarbone or forearm for natural motion."
+    ],
+    "image": "/images/portfolio/116.jpg",
+    "faqs": [
+      {
+        "question": "What does a sparrow tattoo symbolize?",
+        "answer": "Historically earned by sailors after 5,000 nautical miles, sparrows symbolize safe return home, loyalty, love, and freedom."
+      },
+      {
+        "question": "What is the difference between a swallow and a sparrow tattoo?",
+        "answer": "Swallows have forked tails and are sleeker, while sparrows have rounded tails and fuller bodies, though both share rich maritime symbolism."
+      }
+    ]
   }
 ];
