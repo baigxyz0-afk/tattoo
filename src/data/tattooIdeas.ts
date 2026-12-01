@@ -4920,5 +4920,124 @@ The design is also about home and direction: a reminder of where you come from w
         "answer": "Areas close to bone like the temple and cheekbone rate around 6–7/10, though small pieces finish quickly."
       }
     ]
+  },
+  {
+    "id": 213,
+    "slug": "simple-tattoo-designs",
+    "title": "Simple Tattoo Designs",
+    "keyword": "simple tattoo designs",
+    "category": "Trending & Modern",
+    "shortDescription": "Explore timeless simple tattoo designs including clean line art, minimalist symbols, dainty florals, and effortless first-tattoo ideas.",
+    "meaning": "Clarity, understated elegance, personal meaning without visual clutter.",
+    "bestPlacements": [
+      "Inner Wrist",
+      "Forearm",
+      "Ankle",
+      "Collarbone"
+    ],
+    "painLevel": "Low (2/10)",
+    "healingTime": "1 to 2 weeks",
+    "popularStyles": [
+      "Minimalist",
+      "Fine Line",
+      "Single Needle",
+      "Line Art"
+    ],
+    "designTips": [
+      "Focus on clean, confident linework with generous negative space.",
+      "Simple designs age best when lines are not overly thin or packed too tightly.",
+      "Ideal for first-time tattoo collectors seeking quick 20–45 minute sessions."
+    ],
+    "image": "/images/portfolio/113.jpg",
+    "faqs": [
+      {
+        "question": "What are the best simple tattoo designs for beginners?",
+        "answer": "Minimalist waves, crescent moons, single-line florals, tiny hearts, and meaningful dates or coordinates are top beginner choices."
+      },
+      {
+        "question": "How long does a simple tattoo take to heal?",
+        "answer": "Most simple line-art tattoos heal on the surface within 10 to 14 days."
+      }
+    ]
+  },
+  {
+    "id": 214,
+    "slug": "henna-tattoo-designs",
+    "title": "Henna Tattoo Designs",
+    "keyword": "henna mehndi tattoo designs",
+    "category": "Styles & Techniques",
+    "shortDescription": "Discover intricate henna and mehndi-inspired tattoo designs featuring ornamental mandalas, lace patterns, and flowing botanicals.",
+    "meaning": "Celebration, protection, spiritual harmony, and ornate cultural artistry.",
+    "bestPlacements": [
+      "Hand",
+      "Forearm",
+      "Foot",
+      "Sternum",
+      "Shoulder"
+    ],
+    "painLevel": "Moderate (4/10)",
+    "healingTime": "2 to 3 weeks",
+    "popularStyles": [
+      "Ornamental",
+      "Dotwork",
+      "Mandala",
+      "Fine Line"
+    ],
+    "designTips": [
+      "Use fine dotwork and negative space so intricate lace-like patterns stay crisp over time.",
+      "Align ornamental symmetry with natural hand, wrist, or sternum contours.",
+      "Allow slightly larger spacing between filigree loops on high-movement areas like hands and feet."
+    ],
+    "image": "/images/portfolio/1.jpg",
+    "faqs": [
+      {
+        "question": "Can henna-style designs be done as permanent tattoos?",
+        "answer": "Yes, permanent ornamental and dotwork tattoos capture traditional mehndi lace, lotus, and mandala patterns using fine-line black ink."
+      },
+      {
+        "question": "Where do henna-inspired tattoos look best?",
+        "answer": "The back of the hand, forearm, top of the foot, and sternum are the most popular placements."
+      }
+    ]
+  },
+  {
+    "id": 215,
+    "slug": "flower-tattoo-designs",
+    "title": "Flower Tattoo Designs",
+    "keyword": "flower tattoo ideas",
+    "category": "Motifs & Animals",
+    "shortDescription": "Browse stunning flower tattoo designs from fine-line roses and birth month blooms to bold botanical sleeves.",
+    "meaning": "Growth, beauty, renewal, remembrance, and personal milestones.",
+    "bestPlacements": [
+      "Forearm",
+      "Shoulder",
+      "Ribcage",
+      "Thigh",
+      "Ankle"
+    ],
+    "painLevel": "Low to Moderate (3/10)",
+    "healingTime": "2 to 3 weeks",
+    "popularStyles": [
+      "Fine Line",
+      "Botanical",
+      "Watercolor",
+      "Neo-Traditional"
+    ],
+    "designTips": [
+      "Combine birth month flowers of family members into a custom bouquet.",
+      "Use natural stem curvature to wrap gracefully around the forearm or collarbone.",
+      "Choose black-and-grey whip shading for timeless contrast or soft watercolor for vibrancy."
+    ],
+    "image": "/images/portfolio/10.jpg",
+    "faqs": [
+      {
+        "question": "What are the most popular flower tattoos?",
+        "answer": "Roses, lotus flowers, peonies, sunflowers, cherry blossoms, and birth month wildflowers are the most requested."
+      },
+      {
+        "question": "Do fine-line flower tattoos fade?",
+        "answer": "With proper depth and daily SPF 50+ sun protection after healing, fine-line botanicals stay sharp for years."
+      }
+    ]
   }
 ];
