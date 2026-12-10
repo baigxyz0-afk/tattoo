@@ -5157,5 +5157,162 @@ The design is also about home and direction: a reminder of where you come from w
         "answer": "Swallows have forked tails and are sleeker, while sparrows have rounded tails and fuller bodies, though both share rich maritime symbolism."
       }
     ]
+  },
+  {
+    "id": 219,
+    "slug": "flame-tattoo",
+    "title": "Flame Tattoo",
+    "keyword": "fire flame tattoo ideas",
+    "category": "Motifs & Animals",
+    "shortDescription": "Explore bold flame tattoo designs from traditional hot-rod fire and minimalist single-line flames to cyber-sigilism.",
+    "meaning": "Passion, transformation, inner drive, rebirth, and unstoppable energy.",
+    "bestPlacements": [
+      "Forearm",
+      "Ankle",
+      "Wrist",
+      "Knee",
+      "Neck"
+    ],
+    "painLevel": "Low to Moderate (4/10)",
+    "healingTime": "2 to 3 weeks",
+    "popularStyles": [
+      "American Traditional",
+      "Cyber Sigilism",
+      "Fine Line",
+      "Blackwork"
+    ],
+    "designTips": [
+      "Angle flame tongues upward along the forearm, shin, or wrist for dynamic motion.",
+      "Traditional red, orange, and yellow gradients pop on lighter skin, while blackwork flames offer timeless contrast.",
+      "Pair flames with skulls, daggers, or dice for classic old-school flash."
+    ],
+    "image": "/images/portfolio/117.jpg",
+    "faqs": [
+      {
+        "question": "What does a flame tattoo symbolize?",
+        "answer": "Flames symbolize passion, transformation, willpower, purification, and rising above adversity."
+      },
+      {
+        "question": "Where do flame tattoos look best?",
+        "answer": "The forearm, wrist, ankle, knee, and calf are popular spots because the vertical movement of fire fits limb anatomy."
+      }
+    ]
+  },
+  {
+    "id": 220,
+    "slug": "music-note-tattoo",
+    "title": "Music Note Tattoo",
+    "keyword": "music note tattoo ideas",
+    "category": "Meanings & Memorials",
+    "shortDescription": "Discover minimalist music note tattoos including treble clefs, soundwaves, heartbeat melodies, and behind-the-ear designs.",
+    "meaning": "Love of music, creativity, emotional healing, and personal rhythm.",
+    "bestPlacements": [
+      "Behind Ear",
+      "Inner Wrist",
+      "Forearm",
+      "Ankle"
+    ],
+    "painLevel": "Low (3/10)",
+    "healingTime": "1 to 2 weeks",
+    "popularStyles": [
+      "Minimalist",
+      "Fine Line",
+      "Watercolor",
+      "Micro-Detail"
+    ],
+    "designTips": [
+      "Combine a treble clef with a heart, bird, or soundwave of your favorite song.",
+      "Keep note stems clean and spaced so they remain sharp on small areas like the wrist or behind the ear.",
+      "Subtle watercolor splashes behind black linework add vibrant artistic energy."
+    ],
+    "image": "/images/portfolio/118.jpg",
+    "faqs": [
+      {
+        "question": "What are the most popular small music tattoo ideas?",
+        "answer": "Treble clefs, eighth notes, soundwave bars, minimalist vinyl records, and tiny headphones are top choices."
+      },
+      {
+        "question": "Where is the best place for a music note tattoo?",
+        "answer": "Behind the ear, on the inner wrist, or along the forearm are the most popular placements."
+      }
+    ]
+  },
+  {
+    "id": 221,
+    "slug": "seashell-tattoo",
+    "title": "Seashell Tattoo",
+    "keyword": "seashell ocean tattoo ideas",
+    "category": "Motifs & Animals",
+    "shortDescription": "Browse delicate seashell tattoos featuring fine-line conch shells, scallops, pearls, and coastal minimalist ink.",
+    "meaning": "Ocean connection, protection, femininity, travel memories, and calm.",
+    "bestPlacements": [
+      "Ankle",
+      "Forearm",
+      "Shoulder",
+      "Ribcage"
+    ],
+    "painLevel": "Low to Moderate (3/10)",
+    "healingTime": "2 weeks",
+    "popularStyles": [
+      "Fine Line",
+      "Dotwork",
+      "Micro-Realism",
+      "Minimalist"
+    ],
+    "designTips": [
+      "Use fine stippling and dotwork to capture natural ridges and spiral textures.",
+      "Pair a seashell with small waves, starfish, or sun rays for a coastal composition.",
+      "Ankle and collarbone placements complement dainty 1 to 2-inch shell designs."
+    ],
+    "image": "/images/portfolio/119.jpg",
+    "faqs": [
+      {
+        "question": "What does a seashell tattoo symbolize?",
+        "answer": "Seashells symbolize the ocean, inner peace, protection, rebirth, and cherished coastal or travel memories."
+      },
+      {
+        "question": "What style works best for seashell tattoos?",
+        "answer": "Fine-line dotwork and micro-realism capture the delicate ridges and spirals of shells best."
+      }
+    ]
+  },
+  {
+    "id": 222,
+    "slug": "pirate-ship-tattoo",
+    "title": "Pirate Ship Tattoo",
+    "keyword": "pirate ship traditional tattoo",
+    "category": "Motifs & Animals",
+    "shortDescription": "Explore classic pirate ship tattoos including American Traditional tall ships, stormy waves, and nautical compasses.",
+    "meaning": "Adventure, freedom, resilience through storms, and charting your own course.",
+    "bestPlacements": [
+      "Chest",
+      "Forearm",
+      "Upper Arm",
+      "Calf",
+      "Back"
+    ],
+    "painLevel": "Moderate (4/10)",
+    "healingTime": "2 to 3 weeks",
+    "popularStyles": [
+      "American Traditional",
+      "Black & Grey Realism",
+      "Neo-Traditional"
+    ],
+    "designTips": [
+      "Give the sails and rigging enough room on the forearm, chest, or upper arm so fine ropes do not blur.",
+      "Frame the ship with crashing traditional waves, storm clouds, or a compass rose.",
+      "Bold traditional outlines ensure the ship remains readable for decades."
+    ],
+    "image": "/images/portfolio/120.jpg",
+    "faqs": [
+      {
+        "question": "What does a pirate ship tattoo mean?",
+        "answer": "A pirate ship or tall ship symbolizes adventure, independence, courage in rough waters, and navigating life on your own terms."
+      },
+      {
+        "question": "Where is the best placement for a ship tattoo?",
+        "answer": "The chest, outer forearm, upper arm, and calf provide ideal canvas space for full sails and ocean waves."
+      }
+    ]
   }
 ];
