@@ -178,6 +178,7 @@ export default function RootLayout({
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
         <link rel="preconnect" href="https://d1kq2dqeox7x40.cloudfront.net" crossOrigin="anonymous" />
         <link rel="dns-prefetch" href="https://d1kq2dqeox7x40.cloudfront.net" />
+        <meta name="google-adsense-account" content="ca-pub-5533075534973171" />
       </head>
       <body suppressHydrationWarning className="min-h-full flex flex-col bg-charcoal text-white selection:bg-accent-gold selection:text-black">
         {/* Google tag (gtag.js) */}
@@ -196,6 +197,12 @@ export default function RootLayout({
             gtag('config', 'G-N6H7PT0G6L');
           `}
         </Script>
+        <Script
+          async
+          strategy="afterInteractive"
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5533075534973171"
+          crossOrigin="anonymous"
+        />
         {/* Schema.org Comprehensive JSON-LD Structured Data */}
         <StructuredData />
         {children}
