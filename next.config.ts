@@ -74,10 +74,6 @@ const staticPageRedirects = [
   { source: "/gallery/:path*", destination: "/tattoo-ideas" },
   { source: "/tattoo-styles", destination: "/" },
   { source: "/tattoo-styles/:path*", destination: "/" },
-  { source: "/privacy-policy", destination: "/" },
-  { source: "/privacy-policy/:path*", destination: "/" },
-  { source: "/terms-of-service", destination: "/" },
-  { source: "/terms-of-service/:path*", destination: "/" },
   { source: "/tattoos", destination: "/tattoo-ideas" },
   { source: "/tattoos/:path*", destination: "/tattoo-ideas" },
   { source: "/ideas", destination: "/tattoo-ideas" },
@@ -125,7 +121,7 @@ const nextConfig: NextConfig = {
         headers: [
           {
             key: 'Content-Security-Policy',
-            value: "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https://d1kq2dqeox7x40.cloudfront.net https://www.google-analytics.com; font-src 'self' https://fonts.gstatic.com data:; connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com; frame-ancestors 'self';",
+            value: "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://www.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https://d1kq2dqeox7x40.cloudfront.net https://www.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com; font-src 'self' https://fonts.gstatic.com data:; connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com; frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com; frame-ancestors 'self';",
           },
           {
             key: 'X-DNS-Prefetch-Control',
